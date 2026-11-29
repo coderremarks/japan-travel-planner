@@ -53,7 +53,7 @@
 
         <!-- Libraries that Spring Boot does not manage (versions checked on Maven Central 2026-11-18) -->
         <springdoc.version>3.2.0</springdoc.version>
-        <bucket4j.version>8.22.0</bucket4j.version>
+        <bucket4j.version>8.23.0</bucket4j.version>
         <bouncycastle.version>1.87</bouncycastle.version>
         <archunit.version>1.5.1</archunit.version>
         <jmh.version>1.37</jmh.version>
